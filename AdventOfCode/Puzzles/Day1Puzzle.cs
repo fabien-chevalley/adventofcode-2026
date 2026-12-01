@@ -5,7 +5,6 @@ public class Day1Puzzle : Puzzle
     public override async ValueTask<long> PartOne()
     {
         long count = 1;
-        long value = 50;
         var lines = await File.ReadAllLinesAsync(Filename);
         var numbers = lines.Select(int.Parse).ToArray();
         var groups = numbers
@@ -20,7 +19,6 @@ public class Day1Puzzle : Puzzle
     public override async ValueTask<long> PartTwo()
     {
         long count = 1;
-        long value = 50;
         var lines = await File.ReadAllLinesAsync(Filename);
         var numbers = lines.Select(int.Parse).ToArray();
         var groups = numbers
